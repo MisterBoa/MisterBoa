@@ -24,6 +24,8 @@ engineering positions.
 
 ## Certifications
 
+- CompTIA A+
+- CompTIA Net+
 - CompTIA Security+
 - Cisco CCNA — In Progress
 
