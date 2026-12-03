@@ -1,6 +1,6 @@
-# Hi, I'm Misael
+# Hello, my name is Misael
 
-I am an IT student interested in network technician and network
+I'm a current IT student interested in network technician and network
 engineering positions.
 
 ## Current Focus
